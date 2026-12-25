@@ -1,0 +1,6 @@
+{
+  "name": "مود الشرطة SQR - بوابة التفعيل",
+  "description": "بوابة تقديم واختبار التفعيل الرسمية لمود الشرطة SQR لاختيار القطاع وإتمام اختبار القبول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
